@@ -4,6 +4,6 @@
    You can also attempt to create another branch and cause yourself some merge conflicts.
    I want you to open a pull request. If you have any questions, list them below and we will resolve them as PR comments.
    If you have no questions, simply write - No questions
-*/
+*/ //
 
 // Your questions below:
