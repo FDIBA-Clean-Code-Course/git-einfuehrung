@@ -7,4 +7,3 @@
 */
 
 // Your questions below: No questions 
-console.log("Test")
