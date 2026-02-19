@@ -6,4 +6,4 @@
    If you have no questions, simply write - No questions
 */
 
-// Your questions below:
+// Your questions below: No questions
