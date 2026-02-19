@@ -6,5 +6,4 @@
    If you have no questions, simply write - No questions
 */
 
-// Your questions below: No questions 
-console.log("Test")
+// Your questions below:
