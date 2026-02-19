@@ -92,5 +92,3 @@ git reset --hard <commit_hash> // geht zu dem gegebenen Commit zurück, löscht 
 
 git revert <commit_hash> // nur für schon synchronisierte Änderungen - setzt den Commit zurück und macht einen neuen Commit mit dem Rücksetzen
 ```
-
-
