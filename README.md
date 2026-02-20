@@ -65,7 +65,15 @@ Regelmäßig müssen wir zuerst ein schon existierendes Repo klonieren.
 git clone <repository-url>
 ```
 
-Das Repo-URL steht im Github Repo.
+Das Repo-URL steht im Github Repo. 
+
+**Wichtig für Mac-Nutzer!**
+Bei Macs ist es unmöglich durch HTTPS ein Repo zu klonieren wegen Sicherheitsgründen. Deshalb soll ein SSH-Schlüssel erstell werden. Das passiert lokal an der Maschine und muss auf dem Github-Account hochgeladen werden.
+Ein detailtes Guide hier:
+1) SSH-Schlüssel erstellen --> [Generating a SSH key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent#generating-a-new-ssh-key)
+2) Auf Github Schlüssel hochladen --> [Adding a new SSH key to your account](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account#adding-a-new-ssh-key-to-your-account) 
+3) Dann einfach das SSH-URL kopieren für den git clone Befehl
+
 
 ## Merges und Merge-Konflikten
 
